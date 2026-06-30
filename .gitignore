@@ -1,0 +1,13 @@
+# Configuration locale (ne jamais commiter d'identifiants réels)
+config/database.local.php
+
+# Système
+.DS_Store
+Thumbs.db
+
+# Éditeurs
+.vscode/
+.idea/
+
+# Logs
+*.log
